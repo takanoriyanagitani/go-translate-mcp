@@ -5,7 +5,7 @@ go 1.25.6
 require (
 	github.com/modelcontextprotocol/go-sdk v1.4.1
 	github.com/ollama/ollama v0.20.3
-	golang.org/x/text v0.37.0
+	golang.org/x/text v0.39.0
 )
 
 require (
